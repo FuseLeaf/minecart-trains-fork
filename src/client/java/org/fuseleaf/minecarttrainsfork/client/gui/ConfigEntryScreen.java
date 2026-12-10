@@ -7,6 +7,7 @@ import me.shedaniel.autoconfig.AutoConfigClient;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.Button.Builder;
 import net.minecraft.client.gui.components.StringWidget;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -41,45 +42,39 @@ public class ConfigEntryScreen extends Screen {
             )
         );
 
-        MutableComponent server = Component.translatable("screen.minecart-trains-fork.config_entry_screen.server");
-        this.addRenderableWidget(
-            Button.builder(
-                isMultiplayerWorld ? server.withStyle(ChatFormatting.RED) : server.withStyle(ChatFormatting.GREEN),
-                button -> {
-                    if (isMultiplayerWorld) {
-                        this.minecraft.gui.setScreen(IllegalOperationScreen.get(this));
-                    } else {
-                        this.minecraft.gui.setScreen(AutoConfigClient.getConfigScreen(ConfigData.class, this).get());
-                    }
+        MutableComponent serverComponent = Component.translatable("screen.minecart-trains-fork.config_entry_screen.server");
+        Builder<?> serverButtonBuilder = Button.builder(
+            isMultiplayerWorld ? serverComponent.withStyle(ChatFormatting.RED) : serverComponent.withStyle(ChatFormatting.GREEN),
+            button -> {
+                if (isMultiplayerWorld) {
+                    this.minecraft.gui.setScreen(IllegalOperationScreen.get(this));
+                } else {
+                    this.minecraft.gui.setScreen(AutoConfigClient.getConfigScreen(ConfigData.class, this).get());
                 }
-            )
-            .bounds(w / 2 - 50, h / 2, 100, 20)
-            .build()
+            }
         );
+        serverButtonBuilder.bounds(w / 2 - 50, h / 2, 100, 20);
+        this.addRenderableWidget(serverButtonBuilder.build());
 
-        MutableComponent client = Component.translatable("screen.minecart-trains-fork.config_entry_screen.client");
-        this.addRenderableWidget(
-            Button.builder(
-                client.withStyle(ChatFormatting.GREEN),
-                button -> {
-                    this.minecraft.gui.setScreen(AutoConfigClient.getConfigScreen(ClientConfigData.class, this).get());
-                }
-            )
-            .bounds(w / 2 - 50, h / 2 + 25, 100, 20)
-            .build()
+        MutableComponent clientComponent = Component.translatable("screen.minecart-trains-fork.config_entry_screen.client");
+        Builder<?> clientButtonBuilder = Button.builder(
+            clientComponent.withStyle(ChatFormatting.GREEN),
+            button -> {
+                this.minecraft.gui.setScreen(AutoConfigClient.getConfigScreen(ClientConfigData.class, this).get());
+            }
         );
+        clientButtonBuilder.bounds(w / 2 - 50, h / 2 + 25, 100, 20);
+        this.addRenderableWidget(clientButtonBuilder.build());
 
-        Component cancel = Component.translatable("screen.minecart-trains-fork.config_entry_screen.cancel");
-        this.addRenderableWidget(
-            Button.builder(
-                cancel,
-                button -> {
-                    this.minecraft.gui.setScreen(parent);
-                }
-            )
-            .bounds(w / 2 - 50, h / 2 + 50, 100, 20)
-            .build()
+        Component cancelComponent = Component.translatable("screen.minecart-trains-fork.config_entry_screen.cancel");
+        Builder<?> cancelButtonBuilder = Button.builder(
+            cancelComponent,
+            button -> {
+                this.minecraft.gui.setScreen(parent);
+            }
         );
+        cancelButtonBuilder.bounds(w / 2 - 50, h / 2 + 50, 100, 20);
+        this.addRenderableWidget(cancelButtonBuilder.build());
     }
 
     @Override

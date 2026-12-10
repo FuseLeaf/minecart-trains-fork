@@ -11,11 +11,10 @@ public class ConfigEnum {
 
     public enum ParticleOption {
 
-        // 26.3 Fabric
+        // 26.4 Fabric
         angry_villager(ParticleTypes.ANGRY_VILLAGER),
         ash(ParticleTypes.ASH),
         bubble(ParticleTypes.BUBBLE),
-        bubble_column_up(ParticleTypes.BUBBLE_COLUMN_UP),
         bubble_pop(ParticleTypes.BUBBLE_POP),
         campfire_cosy_smoke(ParticleTypes.CAMPFIRE_COSY_SMOKE),
         campfire_signal_smoke(ParticleTypes.CAMPFIRE_SIGNAL_SMOKE),
@@ -25,7 +24,6 @@ public class ConfigEnum {
         copper_fire_flame(ParticleTypes.COPPER_FIRE_FLAME),
         crimson_spore(ParticleTypes.CRIMSON_SPORE),
         crit(ParticleTypes.CRIT),
-        current_down(ParticleTypes.CURRENT_DOWN),
         damage_indicator(ParticleTypes.DAMAGE_INDICATOR),
         dolphin(ParticleTypes.DOLPHIN),
         dripping_dripstone_lava(ParticleTypes.DRIPPING_DRIPSTONE_LAVA),
@@ -55,6 +53,7 @@ public class ConfigEnum {
         firework(ParticleTypes.FIREWORK),
         fishing(ParticleTypes.FISHING),
         flame(ParticleTypes.FLAME),
+        freezing(ParticleTypes.FREEZING),
         glow(ParticleTypes.GLOW),
         glow_squid_ink(ParticleTypes.GLOW_SQUID_INK),
         gust(ParticleTypes.GUST),
@@ -65,7 +64,6 @@ public class ConfigEnum {
         infested(ParticleTypes.INFESTED),
         item_cobweb(ParticleTypes.ITEM_COBWEB),
         item_slime(ParticleTypes.ITEM_SLIME),
-        item_snowball(ParticleTypes.ITEM_SNOWBALL),
         landing_honey(ParticleTypes.LANDING_HONEY),
         landing_lava(ParticleTypes.LANDING_LAVA),
         landing_obsidian_tear(ParticleTypes.LANDING_OBSIDIAN_TEAR),

@@ -1,6 +1,7 @@
 package org.fuseleaf.minecarttrainsfork.chaining;
 
 import java.util.HashSet;
+import java.util.Objects;
 import java.util.Set;
 import java.util.UUID;
 
@@ -71,7 +72,7 @@ public class Chaining {
                     stack.remove(parentID);
                 }
 
-                world.playSound(null, cart.getX(), cart.getY(), cart.getZ(), SoundEvents.CHAIN_PLACE, SoundSource.NEUTRAL, 1f, 1.1f);
+                world.playSound(null, cart.getX(), cart.getY(), cart.getZ(), Objects.requireNonNull(SoundEvents.CHAIN.placeSound().get()), SoundSource.NEUTRAL, 1f, 1.1f);
 
                 if (!player.isCreative()) {
                     stack.shrink(1);
@@ -80,7 +81,7 @@ public class Chaining {
                 stack.remove(parentID);
             } else {
                 stack.set(parentID, cart.getUUID());
-                world.playSound(null, cart.getX(), cart.getY(), cart.getZ(), SoundEvents.CHAIN_HIT, SoundSource.NEUTRAL, 1f, 1.1f);
+                world.playSound(null, cart.getX(), cart.getY(), cart.getZ(), Objects.requireNonNull(SoundEvents.CHAIN.hitSound().get()), SoundSource.NEUTRAL, 1f, 1.1f);
             }
 
             return InteractionResult.SUCCESS;
