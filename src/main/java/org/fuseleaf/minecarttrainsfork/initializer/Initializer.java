@@ -33,7 +33,11 @@ public class Initializer {
 
         private static void init() {
             try {
-                Class.forName("me.shedaniel.autoconfig.AutoConfig");
+                Class.forName(
+                    Constant.Extension.AUTO_CONFIG_CLASS_NAME,
+                    false,
+                    Initializer.class.getClassLoader()
+                );
 
                 AutoConfig.register(ConfigData.class, GsonConfigSerializer::new);
                 ConfigManager.setConfigData(AutoConfig.getConfigHolder(ConfigData.class).getConfig());

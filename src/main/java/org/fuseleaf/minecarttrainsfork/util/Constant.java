@@ -8,4 +8,9 @@ public class Constant {
 
         public static final String MOD_ID = "minecart-trains-fork";
     }
+
+    public static final class Extension {
+
+        public static final String AUTO_CONFIG_CLASS_NAME = "me.shedaniel.autoconfig.AutoConfig";
+    }
 }
