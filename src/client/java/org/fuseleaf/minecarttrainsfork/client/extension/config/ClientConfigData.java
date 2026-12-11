@@ -1,5 +1,7 @@
 package org.fuseleaf.minecarttrainsfork.client.extension.config;
 
+import org.fuseleaf.minecarttrainsfork.util.Constant;
+
 import org.jspecify.annotations.NonNull;
 
 import me.shedaniel.autoconfig.ConfigData;
@@ -9,7 +11,7 @@ import me.shedaniel.autoconfig.annotation.ConfigEntry;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.particles.SimpleParticleType;
 
-@Config(name = "minecart-trains-fork-client")
+@Config(name = Constant.Extension.CLIENT_CONFIG_NAME)
 public class ClientConfigData implements ConfigData {
 
     /* # General */
