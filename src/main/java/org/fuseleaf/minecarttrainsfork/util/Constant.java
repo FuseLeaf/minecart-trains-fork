@@ -12,6 +12,7 @@ public class Constant {
     public static final class Extension {
 
         public static final String AUTO_CONFIG_CLASS_NAME = "me.shedaniel.autoconfig.AutoConfig";
+        public static final String SERVER_CONFIG_NAME = "minecart-trains-fork-server";
         public static final String CLIENT_CONFIG_NAME = "minecart-trains-fork-client";
     }
 
