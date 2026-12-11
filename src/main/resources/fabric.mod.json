@@ -12,7 +12,7 @@
 		"issues": "https://github.com/FuseLeaf/minecart-trains-fork/issues",
 		"sources": "https://github.com/FuseLeaf/minecart-trains-fork"
 	},
-	"license": "GPL-3.0",
+	"license": "GPL-3.0-or-later",
 	"icon": "assets/minecart-trains-fork/logo/icon.png",
 	"environment": "*",
 	"entrypoints": {
