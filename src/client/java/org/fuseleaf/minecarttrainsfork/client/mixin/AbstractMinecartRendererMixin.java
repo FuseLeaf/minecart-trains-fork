@@ -8,7 +8,7 @@ import net.minecraft.world.entity.vehicle.minecart.AbstractMinecart;
 import net.minecraft.world.phys.Vec3;
 
 import org.fuseleaf.minecarttrainsfork.client.render.ChainingRender;
-import org.fuseleaf.minecarttrainsfork.util.LogUtil;
+import org.fuseleaf.minecarttrainsfork.util.Log;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -57,19 +57,19 @@ public class AbstractMinecartRendererMixin {
         try {
             ChainingRender.linkParticle(entity);
         } catch (Throwable ex) {
-            LogUtil.print("Link particle error: " + ex);
+            Log.LOGGER.error("Link particle error", ex);
         }
 
         try {
             ChainingRender.headParticle(entity);
         } catch (Throwable ex) {
-            LogUtil.print("Head particle error: " + ex);
+            Log.LOGGER.error("Head particle error", ex);
         }
 
         try {
             ChainingRender.linkLine(entity, cachedCameraPos, cachedStack, cachedCollector);
         } catch (Throwable ex) {
-            LogUtil.print("Link line error: " + ex);
+            Log.LOGGER.error("Link line error", ex);
         }
     }
 }
