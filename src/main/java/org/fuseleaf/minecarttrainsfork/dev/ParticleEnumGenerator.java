@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.fuseleaf.minecarttrainsfork.util.LogUtil;
+import org.fuseleaf.minecarttrainsfork.util.Log;
 
 import net.minecraft.SharedConstants;
 import net.minecraft.core.particles.ParticleTypes;
@@ -44,9 +44,9 @@ public class ParticleEnumGenerator {
                 }
             }
 
-            LogUtil.print("The enumeration list has been generated.");
+            Log.LOGGER.info("The enumeration list has been generated.");
         } catch (IOException e) {
-            e.printStackTrace();
+            Log.LOGGER.error("Failed to generate particle enumeration list", e);
         }
     }
 }

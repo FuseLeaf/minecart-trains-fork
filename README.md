@@ -108,3 +108,7 @@ Special thanks to [Minecart Trains](https://github.com/Larsens-Mods/minecart-tra
 - 2025.10.12: The project was forked from Minecart Trains.
 - 2025.12.08: Starting from version 2.0.0, the project uses a completely new architecture.
 - 2026.06.30: The project became independent from the forked network.
+
+## License
+
+GPL-3.0-or-later (GNU General Public License v3.0 or later)

@@ -2,6 +2,7 @@ package org.fuseleaf.minecarttrainsfork.client.gui;
 
 import org.fuseleaf.minecarttrainsfork.client.extension.config.ClientConfigData;
 import org.fuseleaf.minecarttrainsfork.extension.config.ConfigData;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import me.shedaniel.autoconfig.AutoConfigClient;
 
@@ -30,7 +31,7 @@ public class ConfigEntryScreen extends Screen {
         boolean inWorld = this.minecraft.level != null && this.minecraft.player != null;
         boolean isMultiplayerWorld = inWorld && this.minecraft.getCurrentServer() != null;
 
-        Component title = Component.translatable("screen.minecart-trains-fork.config_entry_screen.title");
+        Component title = Component.translatable(Constant.I18n.SCREEN_CONFIG_ENTRY_SCREEN_TITLE);
         this.addRenderableWidget(
             new StringWidget(
                 w / 2 - this.font.width(title) / 2,
@@ -42,7 +43,7 @@ public class ConfigEntryScreen extends Screen {
             )
         );
 
-        MutableComponent serverComponent = Component.translatable("screen.minecart-trains-fork.config_entry_screen.server");
+        MutableComponent serverComponent = Component.translatable(Constant.I18n.SCREEN_CONFIG_ENTRY_SCREEN_SERVER);
         Builder<?> serverButtonBuilder = Button.builder(
             isMultiplayerWorld ? serverComponent.withStyle(ChatFormatting.RED) : serverComponent.withStyle(ChatFormatting.GREEN),
             button -> {
@@ -56,7 +57,7 @@ public class ConfigEntryScreen extends Screen {
         serverButtonBuilder.bounds(w / 2 - 50, h / 2, 100, 20);
         this.addRenderableWidget(serverButtonBuilder.build());
 
-        MutableComponent clientComponent = Component.translatable("screen.minecart-trains-fork.config_entry_screen.client");
+        MutableComponent clientComponent = Component.translatable(Constant.I18n.SCREEN_CONFIG_ENTRY_SCREEN_CLIENT);
         Builder<?> clientButtonBuilder = Button.builder(
             clientComponent.withStyle(ChatFormatting.GREEN),
             button -> {
@@ -66,7 +67,7 @@ public class ConfigEntryScreen extends Screen {
         clientButtonBuilder.bounds(w / 2 - 50, h / 2 + 25, 100, 20);
         this.addRenderableWidget(clientButtonBuilder.build());
 
-        Component cancelComponent = Component.translatable("screen.minecart-trains-fork.config_entry_screen.cancel");
+        Component cancelComponent = Component.translatable(Constant.I18n.SCREEN_CONFIG_ENTRY_SCREEN_CANCEL);
         Builder<?> cancelButtonBuilder = Button.builder(
             cancelComponent,
             button -> {

@@ -1,9 +1,11 @@
 package org.fuseleaf.minecarttrainsfork.extension.config;
 
+import org.fuseleaf.minecarttrainsfork.util.Constant;
+
 import me.shedaniel.autoconfig.annotation.Config;
 import me.shedaniel.autoconfig.annotation.ConfigEntry;
 
-@Config(name = "minecart-trains-fork-server")
+@Config(name = Constant.Extension.SERVER_CONFIG_NAME)
 public class ConfigData implements me.shedaniel.autoconfig.ConfigData {
 
     /* # General */

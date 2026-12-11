@@ -2,7 +2,8 @@ package org.fuseleaf.minecarttrainsfork.client.extension.config;
 
 import org.fuseleaf.minecarttrainsfork.client.config.ClientConfigManager;
 import org.fuseleaf.minecarttrainsfork.client.gui.ConfigEntryScreen;
-import org.fuseleaf.minecarttrainsfork.client.util.ToastUtil;
+import org.fuseleaf.minecarttrainsfork.client.util.Toast;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import org.jspecify.annotations.NonNull;
 
@@ -17,10 +18,7 @@ public class ConfigEntry implements ModMenuApi {
             if (ClientConfigManager.isConfigAvailable()) {
                 return new ConfigEntryScreen(parent);
             } else {
-                ToastUtil.toast(
-                    "toast.minecart-trains-fork.api_not_found.title",
-                    "toast.minecart-trains-fork.api_not_found.desc"
-                );
+                Toast.toast(Constant.I18n.TOAST_API_NOT_FOUND_TITLE, Constant.I18n.TOAST_API_NOT_FOUND_DESC);
 
                 return parent;
             }

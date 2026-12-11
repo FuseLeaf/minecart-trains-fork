@@ -1,11 +1,11 @@
 package org.fuseleaf.minecarttrainsfork.initializer;
 
-import org.fuseleaf.minecarttrainsfork.MinecartTrainsFork;
 import org.fuseleaf.minecarttrainsfork.chaining.ChainableComponents;
 import org.fuseleaf.minecarttrainsfork.chaining.Chaining;
 import org.fuseleaf.minecarttrainsfork.config.ConfigManager;
 import org.fuseleaf.minecarttrainsfork.extension.config.ConfigData;
 import org.fuseleaf.minecarttrainsfork.network.RelationshipPayload;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import me.shedaniel.autoconfig.AutoConfig;
 import me.shedaniel.autoconfig.serializer.GsonConfigSerializer;
@@ -33,7 +33,11 @@ public class Initializer {
 
         private static void init() {
             try {
-                Class.forName("me.shedaniel.autoconfig.AutoConfig");
+                Class.forName(
+                    Constant.Extension.AUTO_CONFIG_CLASS_NAME,
+                    false,
+                    Initializer.class.getClassLoader()
+                );
 
                 AutoConfig.register(ConfigData.class, GsonConfigSerializer::new);
                 ConfigManager.setConfigData(AutoConfig.getConfigHolder(ConfigData.class).getConfig());
@@ -45,7 +49,7 @@ public class Initializer {
 
         @SuppressWarnings("null")
         private static void init() {
-            Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, Identifier.fromNamespaceAndPath(MinecartTrainsFork.MOD_ID, "parent_id"), ChainableComponents.PARENT_ID);
+            Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, Identifier.fromNamespaceAndPath(Constant.Core.MOD_ID, "parent_id"), ChainableComponents.PARENT_ID);
         }
     }
 

@@ -5,8 +5,8 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.UUID;
 
-import org.fuseleaf.minecarttrainsfork.MinecartTrainsFork;
 import org.fuseleaf.minecarttrainsfork.network.NetworkManager;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
@@ -53,8 +53,8 @@ public class Chaining {
                     }
 
                     if (train.contains(cartIChainable) || (parentIChainable).getChainedChild() != null) {
-                        player.sendOverlayMessage(Component.translatable(MinecartTrainsFork.MOD_ID + " ")
-                            .append(Component.translatable("message.minecart-trains-fork.invalid_chaining"))
+                        player.sendOverlayMessage(Component.translatable(Constant.Core.MOD_ID + " ")
+                            .append(Component.translatable(Constant.I18n.MESSAGE_INVALID_CHAINING))
                             .withStyle(ChatFormatting.RED));
 
                         return InteractionResult.PASS;
