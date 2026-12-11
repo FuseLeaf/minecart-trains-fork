@@ -117,7 +117,7 @@ public class Connection {
 
         if (!lastMainHand.is(Items.IRON_CHAIN) && current.is(Items.IRON_CHAIN)) {
             player.sendOverlayMessage(Component.translatable(Constant.Core.MOD_ID + " ")
-                .append(Component.translatable("message.minecart-trains-fork.chaining_started"))
+                .append(Component.translatable(Constant.I18n.MESSAGE_CHAINING_STARTED))
                 .setStyle(Style.EMPTY.withInsertion("MINECARTTRAINSFORK_OPTIONAL"))
                 .withStyle(ChatFormatting.GREEN));
         }
@@ -134,7 +134,7 @@ public class Connection {
             }
 
             player.sendOverlayMessage(Component.translatable(Constant.Core.MOD_ID + " ")
-                .append(Component.translatable("message.minecart-trains-fork.chaining_cleared"))
+                .append(Component.translatable(Constant.I18n.MESSAGE_CHAINING_CLEARED))
                 .setStyle(Style.EMPTY.withInsertion("MINECARTTRAINSFORK_OPTIONAL"))
                 .withStyle(ChatFormatting.YELLOW));
         }

@@ -54,7 +54,7 @@ public class Chaining {
 
                     if (train.contains(cartIChainable) || (parentIChainable).getChainedChild() != null) {
                         player.sendOverlayMessage(Component.translatable(Constant.Core.MOD_ID + " ")
-                            .append(Component.translatable("message.minecart-trains-fork.invalid_chaining"))
+                            .append(Component.translatable(Constant.I18n.MESSAGE_INVALID_CHAINING))
                             .withStyle(ChatFormatting.RED));
 
                         return InteractionResult.PASS;

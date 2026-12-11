@@ -14,4 +14,24 @@ public class Constant {
         public static final String AUTO_CONFIG_CLASS_NAME = "me.shedaniel.autoconfig.AutoConfig";
         public static final String CLIENT_CONFIG_NAME = "minecart-trains-fork-client";
     }
+
+    public static final class I18n {
+
+        public static final String TOAST_API_NOT_FOUND_TITLE = "toast.minecart-trains-fork.api_not_found.title";
+        public static final String TOAST_API_NOT_FOUND_DESC = "toast.minecart-trains-fork.api_not_found.desc";
+
+        public static final String MESSAGE_CHAINING_STARTED = "message.minecart-trains-fork.chaining_started";
+        public static final String MESSAGE_CHAINING_CLEARED = "message.minecart-trains-fork.chaining_cleared";
+        public static final String MESSAGE_INVALID_CHAINING = "message.minecart-trains-fork.invalid_chaining";
+
+        public static final String SCREEN_CONFIG_ENTRY_SCREEN_TITLE = "screen.minecart-trains-fork.config_entry_screen.title";
+        public static final String SCREEN_CONFIG_ENTRY_SCREEN_SERVER = "screen.minecart-trains-fork.config_entry_screen.server";
+        public static final String SCREEN_CONFIG_ENTRY_SCREEN_CLIENT = "screen.minecart-trains-fork.config_entry_screen.client";
+        public static final String SCREEN_CONFIG_ENTRY_SCREEN_CANCEL = "screen.minecart-trains-fork.config_entry_screen.cancel";
+
+        public static final String SCREEN_ILLEGAL_OPERATION_SCREEN_TITLE = "screen.minecart-trains-fork.illegal_operation_screen.title";
+        public static final String SCREEN_ILLEGAL_OPERATION_SCREEN_DESC = "screen.minecart-trains-fork.illegal_operation_screen.desc";
+        public static final String SCREEN_ILLEGAL_OPERATION_SCREEN_YES = "screen.minecart-trains-fork.illegal_operation_screen.yes";
+        public static final String SCREEN_ILLEGAL_OPERATION_SCREEN_NO = "screen.minecart-trains-fork.illegal_operation_screen.no";
+    }
 }
