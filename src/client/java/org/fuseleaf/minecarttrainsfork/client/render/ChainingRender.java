@@ -2,9 +2,9 @@ package org.fuseleaf.minecarttrainsfork.client.render;
 
 import java.util.UUID;
 
-import org.fuseleaf.minecarttrainsfork.MinecartTrainsFork;
 import org.fuseleaf.minecarttrainsfork.chaining.Chainable;
 import org.fuseleaf.minecarttrainsfork.client.config.ClientConfigManager;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import org.joml.Matrix4f;
 
@@ -100,7 +100,7 @@ public class ChainingRender {
 
         submitNodeCollector.submitCustomGeometry(
             poseStack,
-            RenderTypes.entityCutout(Identifier.fromNamespaceAndPath(MinecartTrainsFork.MOD_ID, "textures/chain.png")),
+            RenderTypes.entityCutout(Identifier.fromNamespaceAndPath(Constant.Core.MOD_ID, "textures/chain.png")),
             (pose, buffer) -> {
                 Matrix4f matrix = pose.pose();
 

@@ -2,8 +2,8 @@ package org.fuseleaf.minecarttrainsfork.chaining;
 
 import java.util.UUID;
 
-import org.fuseleaf.minecarttrainsfork.MinecartTrainsFork;
 import org.fuseleaf.minecarttrainsfork.network.NetworkManager;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import org.jspecify.annotations.Nullable;
 
@@ -116,7 +116,7 @@ public class Connection {
     public static void exit(ItemStack current, ItemStack lastMainHand, Player player) {
 
         if (!lastMainHand.is(Items.IRON_CHAIN) && current.is(Items.IRON_CHAIN)) {
-            player.sendOverlayMessage(Component.translatable(MinecartTrainsFork.MOD_ID + " ")
+            player.sendOverlayMessage(Component.translatable(Constant.Core.MOD_ID + " ")
                 .append(Component.translatable("message.minecart-trains-fork.chaining_started"))
                 .setStyle(Style.EMPTY.withInsertion("MINECARTTRAINSFORK_OPTIONAL"))
                 .withStyle(ChatFormatting.GREEN));
@@ -133,7 +133,7 @@ public class Connection {
                 }
             }
 
-            player.sendOverlayMessage(Component.translatable(MinecartTrainsFork.MOD_ID + " ")
+            player.sendOverlayMessage(Component.translatable(Constant.Core.MOD_ID + " ")
                 .append(Component.translatable("message.minecart-trains-fork.chaining_cleared"))
                 .setStyle(Style.EMPTY.withInsertion("MINECARTTRAINSFORK_OPTIONAL"))
                 .withStyle(ChatFormatting.YELLOW));

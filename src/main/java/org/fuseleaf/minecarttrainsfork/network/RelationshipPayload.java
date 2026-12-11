@@ -2,7 +2,7 @@ package org.fuseleaf.minecarttrainsfork.network;
 
 import java.util.UUID;
 
-import org.fuseleaf.minecarttrainsfork.MinecartTrainsFork;
+import org.fuseleaf.minecarttrainsfork.util.Constant;
 
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
@@ -15,7 +15,7 @@ import net.minecraft.resources.Identifier;
 public record RelationshipPayload(@Nullable UUID childUUID, @Nullable UUID parentUUID) implements CustomPacketPayload {
 
     public static @NonNull final Type<RelationshipPayload> TYPE = new Type<>(
-        Identifier.fromNamespaceAndPath(MinecartTrainsFork.MOD_ID, "relationship")
+        Identifier.fromNamespaceAndPath(Constant.Core.MOD_ID, "relationship")
     );
 
     @Override
